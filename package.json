@@ -1,5 +1,5 @@
 {
-  "homepage": "https://github.com/Aarush-Kumar0708/Netra-React",
+  "homepage": "https://aarush-kumar0708.github.io/Netra-React/",
   "name": "netra-react",
   "private": true,
   "version": "0.0.0",
@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.3.1",
